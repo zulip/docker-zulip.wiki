@@ -2,7 +2,7 @@
 
 ## Database aka DB
 * `DB_HOST`
-* `DB_PORT`
+* `DB_HOST_PORT`
 * `DB_USER`
 * `DB_PASS`
 * `DB_NAME`
@@ -15,7 +15,7 @@
 ## Redis
 * `REDIS_RATE_LIMITING`
 * `REDIS_HOST`
-* `REDIS_PORT`
+* `REDIS_HOST_PORT`
 
 ## Memcached
 * `MEMCACHED_HOST`

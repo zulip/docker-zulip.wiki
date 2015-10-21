@@ -19,7 +19,7 @@
 
 ## Memcached
 * `MEMCACHED_HOST`
-* `MEMCACHED_PORT`
+* `MEMCACHED_HOST_PORT`
 * `MEMCACHED_TIMEOUT`
 
 ## Zulip User Creation

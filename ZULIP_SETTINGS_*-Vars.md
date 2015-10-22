@@ -3,16 +3,19 @@
     * **Required**
     * Description: Not setting this var will result in an error from Zulip
 * `EMAIL_HOST`
-    * Default: `smtp.example.com`
-    * Description: Email smtp server host
+    * Description: SMTP server host
 * `EMAIL_PORT`
     * Default: `25`
-    * Description: Email smtp server port
+    * Description: SMTP server port
 * `EMAIL_HOST_USER`
-    * Description: Database server address
+    * Description: SMTP username
+* `EMAIL_HOST_PASSWORD`
+    * Description: SMTP user password
 * `EMAIL_USE_TLS`
     * Value: `True` or `False`
-    * Description: Database server address
+* `EMAIL_USE_SSL`
+    * Value: `True` or `False`
+    * Description: Enable SSL for SMTP server
 * `DEFAULT_FROM_EMAIL`
     * Description: ZULIP_SETTINGS_EMAIL_HOST
 * `NOREPLY_EMAIL_ADDRESS`

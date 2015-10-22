@@ -33,9 +33,9 @@ There are some required configuration variables you need to set, **without them 
     * Description: New user domain/realm
 
 ## Optional Variables
-* `ZULIP_AUTH_BACKENDS_*`
+* `ZULIP_AUTH_BACKENDS`
     * Example: `EmailAuthBackend`
-    * Description: Authentication Backends to use
+    * Description: Comma seperated list of authentication backends to use/enable
 * `DB_HOST`
     * Description: Database server address
 * `MEMCACHED_HOST`

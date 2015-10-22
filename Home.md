@@ -17,12 +17,12 @@ Thanks to dropbox for Open Sourcing Zulip! - [Zulip's Github](https://github.com
 
 ## How to configure the container
 
-See the [Configuration](Configuration) Page for infos about configuring the container to suit your needs.
+See the [Configuration](https://github.com/Galexrt/docker-zulip/wiki/Configuration) Page for infos about configuring the container to suit your needs.
 
 ***
 
 ## How to get the container:
-### For the current latest Zulip version 1.3.7 use:
+### For docker use:
 `docker pull quay.io/galexrt/zulip:1.3.7`
 
 ### For the latest development image changes use:
@@ -45,6 +45,10 @@ Change to the root of the source folder and use `docker-compose up`.
 Change to the root of the source folder and use `kubectl create -f ./kubernetes/`.
 
 ***
+
+## Community
+
+* Chat with other docker-zulip users in the **IRC**. On the [IRC Freenode Webchat](https://webchat.freenode.net) or using a client [Join IRC channel](irc://chat.freenode.net:6697/#docker-zulip) server, in the #docker-zulip channel
 
 ## Contributing
 

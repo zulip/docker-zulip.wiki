@@ -1,7 +1,8 @@
 **This page is made for everyone that thinks he has a bug or an error.**
 I'll explain the parts of the logs, so you know why it isn't a bug or an error.
 
-Some lines may differ from time to time, because docker-zulip is constantly updated.
+**Please Note**:
+> Some lines may differ from time to time, because docker-zulip is constantly updated.
 
 ## zulip_1 log output
 

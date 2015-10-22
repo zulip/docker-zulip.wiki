@@ -3,7 +3,7 @@ For an explanation of each environment config variable see [Env-Vars](Env-Vars) 
 ***
 There are some required configuration variables you need to set, **without them Zulip will not work**.
 
-## Required:
+## Required Variables
 * `ZULIP_SETTINGS_EXTERNAL_HOST`
     * Example: `zulip.example.com`
     * Description: the external host zulip is reachable under
@@ -25,16 +25,14 @@ There are some required configuration variables you need to set, **without them 
     * Description: Smtp server username
 * `ZULIP_SECRETS_email_password`
     * Description: Smtp server user password, needs to set using secrets
-
-## Curently not in use
 * `ZULIP_USER_EMAIL`
     * Description: New user email
 * `ZULIP_USER_PASS`
     * Description: New user password
 * `ZULIP_USER_DOMAIN`
-    * Description: The domain the new user will be created in
+    * Description: New user domain/realm
 
-## Optional:
+## Optional Variables
 * `ZULIP_AUTH_BACKENDS_*`
     * Example: `EmailAuthBackend`
     * Description: Authentication Backends to use

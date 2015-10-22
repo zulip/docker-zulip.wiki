@@ -2,11 +2,11 @@ To use Google Apps authentication you will need to do the following steps:
 
 1. Follow these steps to get your Google oauth2 client secret and client id.
     * Visit https://console.developers.google.com, setup an Oauth2 client ID that allows redirects to e.g. https://zulip.example.com/accounts/login/google/done/.`
-    * `Then click into the APIs and Auth section (in the sidebar on the left side of the page), APIs, then under "Social APIs" click on "Google+ API" and click the button to enable the API.`
+    * Then click into the APIs and Auth section (in the sidebar on the left side of the page), APIs, then under "Social APIs" click on "Google+ API" and click the button to enable the API.
 2. Add `GoogleMobileOauth2Backend` as an authentication backend to the `ZULIP_AUTH_BACKENDS` env var , if it doesn't exist create it in the `docker-compose.yml`.
     - Example: `ZULIP_AUTH_BACKENDS="EmailAuthBackend,GoogleMobileOauth2Backend"`
 3. Add `ZULIP_SECRETS_google_oauth2_client_secret="YOUR_GOOGLE_CLIENT_SECRET"` to your `docker-compose.yml`
-4. Add `GOOGLE_OAUTH2_CLIENT_ID="YOUR_GOOGLE_CLIENT_ID"` to your `docker-compose.yml`
+4. Add `ZULIP_SETTINGS_GOOGLE_OAUTH2_CLIENT_ID="YOUR_GOOGLE_CLIENT_ID"` to your `docker-compose.yml`
 5. Start your docker Zulip (**Hint**: `docker-compose up`)
 
 If you have any trouble setting Google Apps Authentication up, feel free to create a ticket.

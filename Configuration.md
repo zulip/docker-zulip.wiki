@@ -28,11 +28,11 @@ There are some required configuration variables you need to set, **without them 
 
 ## Curently not in use
 * `ZULIP_USER_EMAIL`
-    * Description: User email
+    * Description: New user email
 * `ZULIP_USER_PASS`
-    * Description: User password
+    * Description: New user password
 * `ZULIP_USER_DOMAIN`
-    * Description: The domain the new user should be in
+    * Description: The domain the new user will be created in
 
 ## Optional:
 * `ZULIP_AUTH_BACKENDS_*`

@@ -55,20 +55,6 @@
     * Value: Timeout in seconds
     * Description: Memcached connection timeout
 
-## Zulip User Creation (Currently not working)
-* `ZULIP_USER_FULLNAME`
-    * Default: `127.0.0.1`
-    * Description: First Zulip full name
-* `ZULIP_USER_DOMAIN`
-    * Default: `127.0.0.1`
-    * Description: First Zulip user domain
-* `ZULIP_USER_EMAIL`
-    * Default: `127.0.0.1`
-    * Description: First Zulip user email address
-* `ZULIP_USER_PASS`
-    * Default: `127.0.0.1`
-    * Description: First Zulip user password
-
 ## Zulip Settings
 * `ZULIP_SETTINGS_*`
     * Default: `""`
@@ -119,6 +105,20 @@
     * Default: ``, but if set uses `ZULIP_SETTINGS_EXTERNAL_HOST`
     * Value: A valid OpenSSL CN
     * Description: OpenSSL common name (for example: zulip.example.com)
+
+## Zulip User Creation (Currently not working)
+* `ZULIP_USER_FULLNAME`
+    * Default: `127.0.0.1`
+    * Description: First Zulip full name
+* `ZULIP_USER_DOMAIN`
+    * Default: `127.0.0.1`
+    * Description: First Zulip user domain
+* `ZULIP_USER_EMAIL`
+    * Default: `127.0.0.1`
+    * Description: First Zulip user email address
+* `ZULIP_USER_PASS`
+    * Default: `127.0.0.1`
+    * Description: First Zulip user password
 
 ## Camo (Currently not used)
 * `CAMO_KEY`

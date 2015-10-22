@@ -14,14 +14,10 @@
     * Value: `True` or `False`
     * Description: Database server address
 * `DEFAULT_FROM_EMAIL`
-    * Default:
-    * Description: 
+    * Description: ZULIP_SETTINGS_EMAIL_HOST
 * `NOREPLY_EMAIL_ADDRESS`
-    * Default:
-    * Description: 
+    * Description: Noreply email address
 * `ADMIN_DOMAIN`
-    * Default:
-    * Description: 
+    * Description: Zulip admin domain
 * `ZULIP_ADMINISTRATOR`
-    * Default:
-    * Description: 
+    * Description: Zulip administrator email

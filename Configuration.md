@@ -1,5 +1,3 @@
-# Configuration
-
 For an explanation of each environment config variable see [Env-Vars](Env-Vars) Page.
 
 ***

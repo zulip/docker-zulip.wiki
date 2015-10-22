@@ -1,6 +1,6 @@
 ## Common example ZULIP_SETTINGS_*
 * `EXTERNAL_HOST`
-    * **Required**
+    * **Required Value**
     * Description: Not setting this var will result in an error from Zulip
 * `EMAIL_HOST`
     * Description: SMTP server host

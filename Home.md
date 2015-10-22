@@ -1,18 +1,24 @@
-# Welcome to the docker-zulip wiki!
+# Welcome to the docker-zulip!
 
-## How to configure the image
+## How to configure the container
 
-See [Configuration](Configuration) Page
+See the [Configuration](Configuration) Page for infos about configuring the container to suit your needs.
 
-## To pull the image use:
-For docker use: `docker pull quay.io/galexrt/zulip:1.3.7`
+***
+## How to get the container:
+### For docker use:
+`docker pull quay.io/galexrt/zulip:1.3.7`
 
-For rocket use: `rkt fetch quay.io/galexrt/zulip:1.3.7`
-___
-**Before you start the container, you'll have to configure the env vars in the `docker-compose.yml`. If you don't configure it, you'll end up with a miss configured Zulip Instance.**
+***
+## **Configure your `docker-compose.yml`, before running the container!**
+**If you don't configure it, you'll end up with a misconfigured Zulip Instance!**
 
-To start the image, you have to use either `docker-compose` or `kubernetes`:
+***
+## Starting the container
+To start the container, you have to use either use `docker-compose` or `kubernetes`:
+
+**Don't forget to configure your `docker-compose.yml` properly!!**
 ### Using docker-compose:
-In the root of source folder, use `docker-compose up`.
+Change to the root of the source folder and use `docker-compose up`.
 ### Using kubernetes:
-In the root of source folder, use `kubectl create -f ./kubernetes/`.
+Change to the root of the source folder and use `kubectl create -f ./kubernetes/`.

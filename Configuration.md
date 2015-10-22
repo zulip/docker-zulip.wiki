@@ -25,12 +25,14 @@ There are some required configuration variables you need to set, **without them 
     * Description: Smtp server username
 * `ZULIP_SECRETS_email_password`
     * Description: Smtp server user password, needs to set using secrets
+
+## Curently not in use
 * `ZULIP_USER_EMAIL`
     * Description: User email
 * `ZULIP_USER_PASS`
     * Description: User password
 * `ZULIP_USER_DOMAIN`
-    * Description: User domain, should be same as used in `ZULIP_SETTINGS_EXTERNAL_HOST`
+    * Description: The domain the new user should be in
 
 ## Optional:
 * `ZULIP_AUTH_BACKENDS_*`

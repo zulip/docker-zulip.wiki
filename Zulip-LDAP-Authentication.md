@@ -3,7 +3,11 @@ Feel free to test it and comment if it's working with the docker container. Than
 
 Set the settings by creating a seperate `ZULIP_SETTINGS_AUTH_LDAP_*` env var in your `docker-compose.yml`.
 
+In addition to the given variables below, there is also the following variable:
+* `POPULATE_PROFILE_VIA_LDAP`
+
 ***
+
 See https://github.com/zulip/zulip/blob/master/zproject/local_settings_template.py#L204-L269
 ```
 ### LDAP integration configuration

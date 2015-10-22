@@ -22,8 +22,11 @@ See the [Configuration](Configuration) Page for infos about configuring the cont
 ***
 
 ## How to get the container:
-### For docker use:
+### For the current latest Zulip version 1.3.7 use:
 `docker pull quay.io/galexrt/zulip:1.3.7`
+
+### For the latest development image changes use:
+`docker pull quay.io/galexrt/zulip:dev`
 
 ***
 

@@ -73,7 +73,7 @@
 * `ZULIP_AUTH_BACKENDS`
     * Default: `EmailAuthBackend`
     * Value: `EmailAuthBackend`, `ZulipRemoteUserBackend`, `GoogleMobileOauth2Backend`, `ZulipLDAPAuthBackend`
-    * Description: Zulip authentication backends, **comma seperated list**
+    * Description: A **comma seperated list** with Zulip authentication backends
 
 ## Zulip Secrets
 * `ZULIP_SECRETS_*`

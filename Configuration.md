@@ -20,11 +20,11 @@ There are some required configuration variables you need to set, **without them 
     * Example: `Zulip <noreply@example.com>`
 * `ZULIP_SETTINGS_EMAIL_HOST`
     * Example: `smtp.1und1.de`
-    * Description: Outgoing smtp server
+    * Description: SMTP server
 * `ZULIP_SETTINGS_EMAIL_HOST_USER`
-    * Description: Smtp server username
+    * Description: SMTP server username
 * `ZULIP_SECRETS_email_password`
-    * Description: Smtp server user password, needs to set using secrets
+    * Description: SMTP server user password, needs to set using secrets
 * `ZULIP_USER_EMAIL`
     * Description: New user email
 * `ZULIP_USER_PASS`

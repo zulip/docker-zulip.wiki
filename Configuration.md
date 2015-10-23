@@ -3,6 +3,8 @@ For an explanation of each environment config variable see [Env-Vars](Env-Vars) 
 ***
 There are some required configuration variables you need to set, **without them Zulip will not work**.
 
+### **All settings for Zulip need the be prefixed with `ZULIP_SETTINGS_`**
+
 ## Required Variables
 * `ZULIP_SETTINGS_EXTERNAL_HOST`
     * Example: `zulip.example.com`

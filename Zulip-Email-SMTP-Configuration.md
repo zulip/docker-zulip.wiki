@@ -1,4 +1,4 @@
-## ZULIP_SETTINGS_EMAIL_* Configuration Vars
+## ZULIP_SETTINGS_EMAIL_* configuration Vars
 * `ZULIP_SETTINGS_EMAIL_HOST`
     * Default: `"smtp.example.com"`
     * Description: SMTP server address

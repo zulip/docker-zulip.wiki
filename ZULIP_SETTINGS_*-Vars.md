@@ -5,11 +5,7 @@
 * `TIME_ZONE`
     * Description: Set the timezone of your Zulip instance, see  http://en.wikipedia.org/wiki/List_of_tz_zones_by_name
 * `LANGUAGE_CODE`
-    * Description: See http://www.i18nguy.com/unicode/language-identifiers.html
-* `USE_X_FORWARDED_HOST`
-    * Default: True
-    * Value: `True` or `False`
-    * Description: Quote from the `settings.py` "Make redirects work properly behind a reverse proxy"
+    * Description: See http://www.i18nguy.com/unicode/language-identifiers.html proxy"
 * `EMAIL_*`
     * See the other variables [Zulip Email SMTP Configuration](https://github.com/Galexrt/docker-zulip/wiki/Zulip-Email-SMTP-Configuration).
 * `ADMIN_DOMAIN`
@@ -28,6 +24,10 @@
     * Default: `False`
     * Value: `True` or `False`
     * Description: Allow name changes for users
+* `USE_X_FORWARDED_HOST`
+    * Default: True
+    * Value: `True` or `False`
+    * Description: Quote from the `settings.py` "Make redirects work properly behind a reverse
 * `TWITTER_CONSUMER_KEY`
     * Description: Twitter consumer key
 * `TWITTER_CONSUMER_SECRET`

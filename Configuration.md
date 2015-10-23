@@ -1,6 +1,9 @@
-For an explanation of each environment config variable see [Env-Vars](Env-Vars) Page.
+**The variables have to be prefixed with `ZULIP_SETTINGS_`** in your `docker-compose.yml`.
 
 ***
+
+For an explanation of each environment config variable see [Env-Vars](https://github.com/Galexrt/docker-zulip/wiki/Env-Vars) Page.
+
 There are some required configuration variables you need to set, **without them Zulip will not work**.
 
 ### **All settings for Zulip need the be prefixed with `ZULIP_SETTINGS_`**

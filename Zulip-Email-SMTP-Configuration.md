@@ -16,6 +16,10 @@
     * Description: SMTP server username
 * `ZULIP_SECRETS_email_password`
     * Description: SMTP server user password
+* `NOREPLY_EMAIL_ADDRESS`
+    * Description: Noreply email address
+* `DEFAULT_FROM_EMAIL`
+    * Description: The default email address the sent emails are from
 
 ***
 

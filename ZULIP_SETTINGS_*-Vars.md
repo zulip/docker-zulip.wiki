@@ -10,24 +10,8 @@
     * Default: True
     * Value: `True` or `False`
     * Description: Quote from the `settings.py` "Make redirects work properly behind a reverse proxy"
-* `EMAIL_HOST`
-    * Description: SMTP server host
-* `EMAIL_PORT`
-    * Default: `25`
-    * Description: SMTP server port
-* `EMAIL_HOST_USER`
-    * Description: SMTP username
-* `EMAIL_HOST_PASSWORD`
-    * Description: SMTP user password
-* `EMAIL_USE_TLS`
-    * Value: `True` or `False`
-* `EMAIL_USE_SSL`
-    * Value: `True` or `False`
-    * Description: Enable SSL for SMTP server
-* `DEFAULT_FROM_EMAIL`
-    * Description: ZULIP_SETTINGS_EMAIL_HOST
-* `NOREPLY_EMAIL_ADDRESS`
-    * Description: Noreply email address
+* `EMAIL_*`
+    * See the other variables [Zulip Email SMTP Configuration](https://github.com/Galexrt/docker-zulip/wiki/Zulip-Email-SMTP-Configuration).
 * `ADMIN_DOMAIN`
     * Description: Zulip admin domain
 * `ZULIP_ADMINISTRATOR`

@@ -128,12 +128,4 @@
     * Value: A valid OpenSSL CN
     * Description: OpenSSL common name (for example: zulip.example.com)
 
-## Camo (Currently not _actively_ used)
-* `CAMO_KEY`
-    * Default: `""`
-    * Value: Camo key
-    * Description: Camo key (automatically set(I'm not sure if it is..))
-* `CAMO_URI`
-    * Default: `""`
-    * Value: A valid camo https URI
-    * Description: Camo server URI
+## LDAP (TODO)

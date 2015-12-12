@@ -1,5 +1,4 @@
-**I haven't tested LDAP authentication yet!!**
-Feel free to test it and comment if it's working with the docker container. Thanks!
+**To enabled the LDAP configuration, set the `ZULIP_LDAP_ENABLED` to `True`!**
 
 Set the settings by creating a seperate `ZULIP_SETTINGS_AUTH_LDAP_*` env var in your `docker-compose.yml`.
 

@@ -1,5 +1,5 @@
 # TL;DR
-To upgrade, you stop all zulip containers.
+To upgrade, you stop all zulip containers. Repull all images and start up the containers again.
 
 ***
 

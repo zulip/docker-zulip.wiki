@@ -1,6 +1,6 @@
 ## **Currently outdated!!**
 
-**This page is made for everyone that thinks he has a bug or an error.**
+**This page is for everyone that thinks he has a bug or an error.**
 I'll explain the parts of the logs, so you know why it isn't a bug or an error.
 
 **Please Note**:

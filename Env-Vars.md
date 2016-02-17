@@ -21,53 +21,44 @@
     * Description: Database name for Zulip to use
 
 ## RabbitMQ
-* `RABBITMQ_HOST`
+* `SETTING_RABBITMQ_HOST`
     * Default: `127.0.0.1`
-    * Description: Rabbitmq server address
-* `RABBITMQ_USERNAME`
+    * Description: RabbitMQ server address
+* `SECRETS_rabbitmq_password`
+    * Description: RabbitMQ server user password
+* `SETTING_RABBITMQ_USERNAME`
     * Default: `zulip`
     * Description: Rabbitmq username
-* `RABBITMQ_PASSWORD`
-    * **DEPRECATED**
-    * Default: `zulip`
-    * Description: Rabbitmq user password
-* `RABBITMQ_PASS`
+* `SETTING_RABBITMQ_PASSWORD`
     * Default: `zulip`
     * Description: Rabbitmq user password
 
 ## Redis
-* `REDIS_RATE_LIMITING`
+* `SETTING_RATE_LIMITING`
     * Default: "True"
     * Value: "True" or "False"
     * Description: Activate Redis rate limiting for Zulip
-* `REDIS_HOST`
+* `SETTING_REDIS_HOST`
     * Default: `127.0.0.1`
     * Description: Redis server address
-* `REDIS_HOST_PORT`
+* `SETTING_REDIS_PORT`
     * Default: `6379`
     * Description: Redis server port
 
 ## Memcached
-* `MEMCACHED_HOST`
-    * Default: `127.0.0.1`
+* `SETTING_MEMCACHED_LOCATION`
+    * Default: `127.0.0.1:11211`
     * Description: Memcached server address
-* `MEMCACHED_HOST_PORT`
-    * Default: `11211`
-    * Description: Memcached server port
-* `MEMCACHED_TIMEOUT`
-    * Default: `3600`
-    * Value: Timeout in seconds
-    * Description: Memcached connection timeout
 
 ## Zulip Settings
-* `ZULIP_SETTINGS_*`
+* `SETTING_*`
     * Default: `""`
     * Value: Everything you want, as long as Zulip uses the var, go ahead :grinning:
     * Description: Zulip settings overwride/creation
 * `ZULIP_CUSTOM_SETTINGS`
     * Default: `""`
-    * Value: Specify multiple custom settings with **linebreaks**
-    * Description: Zulip custom settings
+    * Value: Specify multiple custom settings with **linebreaks**/multiline
+    * Description: Zulip custom settings string
 
 ## Zulip Authentication Backends
 * `ZULIP_AUTH_BACKENDS`
@@ -76,7 +67,7 @@
     * Description: A **comma seperated list** with Zulip authentication backends
 
 ## Zulip Secrets
-* `ZULIP_SECRETS_*`
+* `SECRETS_*`
     * Default: `""`
     * Value: `email_password`, `rabbitmq_password`, `s3_key`, `s3_secret_key`, `android_gcm_api_key`, `google_oauth2_client_secret`, `dropbox_app_key`, `mailchimp_api_key`, `mandrill_api_key`, `twitter_consumer_key`, `twitter_consumer_secret`, `twitter_access_token_key`, `twitter_access_token_secret`
 

@@ -1,4 +1,4 @@
-## Production use Authentication Backends
+# Available Authentication Backends
 * `zproject.backends.EmailAuthBackend`
     * It is used by default. It uses email and password. Login data is stored in the database.
 * `zproject.backends.ZulipRemoteUserBackend`

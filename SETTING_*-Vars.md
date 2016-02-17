@@ -1,4 +1,4 @@
-## Common used ZULIP_SETTINGS_*
+## Common used SETTING_*
 * `EXTERNAL_HOST`
     * **Required Value**
     * Description: Not setting this var will result in an error from Zulip

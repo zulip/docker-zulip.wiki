@@ -74,4 +74,5 @@ LDAP_APPEND_DOMAIN = None
 AUTH_LDAP_USER_ATTR_MAP = {
 # Populate the Django user's name from the LDAP directory.
     "full_name": "c
+}
 ```

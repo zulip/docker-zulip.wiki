@@ -1,5 +1,3 @@
-**To enable the LDAP configuration, set the `ZULIP_LDAP_ENABLED` to `True`!**
-
 Set the settings by creating a seperate `SETTINGS_AUTH_LDAP_*` env var in your `docker-compose.yml`.
 
 In addition to the given variables below, there is also the following variable:

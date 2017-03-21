@@ -2,6 +2,12 @@
 
 ***
 
+To manually edit the `settings.py` add the env var `LINK_SETTINGS_TO_DATA: "true"` and `MANUAL_CONFIGURATION: "true"` to your `docker-compose.yml`.
+These variables will be checked, and then cause a link from the `/etc/zulip` folder to the `$DATA_DIR` to be created.
+The `MANUAL_CONFIGURATION: "true"` causes the `entrypoint.sh` to not run the simple configuration script.
+
+***
+
 For an explanation of each environment config variable see [Env-Vars](https://github.com/Galexrt/docker-zulip/wiki/Env-Vars) Page.
 
 There are some required configuration variables you need to set, **without them Zulip will not work**.

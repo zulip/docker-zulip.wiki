@@ -21,3 +21,8 @@ zulip:
     (Add `-d` after the up to let the zulip containers run in the background)
 
 That's it! Zulip is now running the version you pulled.
+You can confirm you're running the latest version by running:
+```bash
+docker exec -it YOUR_ZULIP_CONTAINER_ID_HERE su -- zulip -c "cat /home/zulip/deployments/current/version.py"
+```
+(Replace `YOUR_ZULIP_CONTAINER_ID_HER`E with your container id, which you can find using `docker ps`)

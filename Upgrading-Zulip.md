@@ -25,4 +25,4 @@ You can confirm you're running the latest version by running:
 ```bash
 docker exec -it YOUR_ZULIP_CONTAINER_ID_HERE su -- zulip -c "cat /home/zulip/deployments/current/version.py"
 ```
-(Replace `YOUR_ZULIP_CONTAINER_ID_HER`E with your container id, which you can find using `docker ps`)
+(Replace `YOUR_ZULIP_CONTAINER_ID_HERE` with your container id, which you can find using `docker ps`)

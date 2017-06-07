@@ -3,10 +3,12 @@ To upgrade, you stop all zulip containers. Repull all images and start up the co
 
 ***
 
+(Optional) Back up your Zulip database data directory first `/opt/docker/zulip/postgresql/data/` (path can be found in `docker-compose.yml`).
+
 # Using `docker-compose`
 You run: `docker-compose stop` and `docker-compose rm`
 
-Run to pull the `v1.3.9` version of this image: `docker pull quay.io/galexrt/zulip:v1.3.9`
+Run to pull the `v1.6.0` version of this image: `docker pull quay.io/galexrt/zulip:v1.6.0`
 
 To start zulip again, run: `docker-compose up`
 

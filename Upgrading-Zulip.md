@@ -5,7 +5,7 @@ To upgrade, you stop all zulip containers. Repull all images and start up the co
 
 # Using `docker-compose`
 
-0. (Optional) Upgrading does not delete your data, but you may want to back up your Zulip database data directory just in case: `/opt/docker/zulip/postgresql/data/` (path can be found in `docker-compose.yml`).
+0. (Optional) Upgrading does not delete your data, but you may want to [back up your Zulip data](http://zulip.readthedocs.io/en/latest/prod-maintain-secure-upgrade.html#backups) just in case. You can find your docker data volumes in `docker-compose.yml`  e.g. `/opt/docker/zulip/postgresql/data/`.
 
 1. Run: `docker-compose stop` and `docker-compose rm` to stop and remove the old containers (does not delete container data)
 

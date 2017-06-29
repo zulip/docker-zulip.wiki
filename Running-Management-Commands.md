@@ -13,6 +13,12 @@ Save this as `zulip_manage.sh`, then you can use it to run commands like so:
 
 ```bash
 ./zulip_manage.sh help
-# OR
+
+Type 'manage.py help <subcommand>' for help on a specific subcommand.
+
+Available subcommands:
+...
+```
+```bash
 ./zulip_manage.sh generate_invite_links --realm yourdomain.com person@example.com
 ```

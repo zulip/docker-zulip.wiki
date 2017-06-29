@@ -5,7 +5,7 @@ To proxy connections to the `docker-zulip` container from nginx running on a hos
 server {
     listen 80;
     server_name zulip.yourdomain.com;
-    return 301 https://$host$request_uri;
+    return 301 https://$host$request_uri;  # redirect http to https
 }
 
 server {

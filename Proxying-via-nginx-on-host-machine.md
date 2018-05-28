@@ -46,4 +46,5 @@ Then make sure you have these settings in your `docker-compose.yml`:
       ...
       SETTING_EXTERNAL_HOST: "zulip.yourdomain.com"
       SETTING_ALLOWED_HOSTS: "['zulip.yourdomain.com', '127.0.0.1']"
+      SETTING_USE_X_FORWARDED_HOST: "True"
 ```

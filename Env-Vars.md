@@ -90,33 +90,8 @@
     * Description: First Zulip user password
 
 ## Certificate generation
-* `ZULIP_AUTO_GENERATE_CERTS`
-    * Default: "True"
-    * Value: "True" or "False"
-    * Description: Auto generate certificates for Zulip(/nginx)
-* `ZULIP_CERTIFICATE_SUBJ`
-    * Default: `""`
-    * Value: A valid OpenSSL subject string
-    * Description: OpenSSL subject string
-* `ZULIP_CERTIFICATE_C`
-    * Default: `US`
-    * Value: A valid OpenSSL C (Country) string
-    * Description: OpenSSL country string
-* `ZULIP_CERTIFICATE_ST`
-    * Default: `Denial`
-    * Value: A valid OpenSSL State (Country) string
-    * Description: OpenSSL state string
-* `ZULIP_CERTIFICATE_L`
-    * Default: `Springfield`
-    * Value: A valid OpenSSL L (Country) string
-    * Description: OpenSSL location(?) string
-* `ZULIP_CERTIFICATE_O`
-    * Default: `Dis`
-    * Value: A valid OpenSSL O (Country) string
-    * Description: OpenSSL oragnization string
-* `ZULIP_CERTIFICATE_CN`
-    * Default: ``, but if set uses `ZULIP_SETTINGS_EXTERNAL_HOST`
-    * Value: A valid OpenSSL CN
-    * Description: OpenSSL common name (for example: zulip.example.com)
+* `SSL_CERTIFICATE_GENERATION`
+    * Default: "self-signed"
+    * Value: "self-signed" or "certbot"
+    * Description: How to auto generate certificates for Zulip(/nginx)
 
-## LDAP (TODO)

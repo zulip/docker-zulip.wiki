@@ -4,7 +4,7 @@ A helper command to do this for you from the parent system is as follows:
 
 ```bash
 #!/bin/bash
-zulip_container_id=$(docker ps | grep galexrt/zulip | awk '{print $1}')
+zulip_container_id=$(docker ps | grep zulip/docker-zulip | awk '{print $1}')
 
 docker exec -it $zulip_container_id bash -c "sudo -u zulip /home/zulip/deployments/current/zulip-venv/bin/python /home/zulip/deployments/current/manage.py $@"
 ```

@@ -1,1 +1,1 @@
-The docker-zulip documentation has largely moved to the [README](https://github.com/zulip/docker-zulip).
+The documentation has moved to https://zulip.readthedocs.io/projects/docker/en/latest/
